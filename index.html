@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>WEB SMKN 4 TASIKMALAYA</title>
+  </head>
+  <body>
+    <!-- header-->
+    <header class="bg-gray-900 sticky top-0 z-10">
+  <nav class="text-white w-11/12 md:container mx-auto py-4 flex justify-between items-center">
+    <!-- Logo + Text sejajar -->
+    <div class="flex items-center gap-3">
+      <img src="/smkn.jpg" class="h-12" alt="SMKN 4 Logo" />
+      <a href="" class="text-3xl font-bold">SMKN 4 TASIKMALAYA</a>
+    </div>
+        <ul class= "menu hidden md:flex md:bg-gray-900 md:relative md:top-0 md:divide-y-0 md:w-auto">
+          <li class="px-7 py-1 hover:text-gray-500 scroll-smooth"><a href="#services">Profil</a></li>
+          <li class="px-7 py-1 hover:text-gray-500 scroll-smooth"><a href="#portofolio">Esktrakulikuler</a></li>
+          <li class="px-7 py-1 hover:text-gray-500 scroll-smooth" ><a href="#about">Tentang</a></li>
+          <li class="px-7 py-1 hover:text-gray-500 md:hover:text-white scroll-smooth"><a href="" class="md:border-2 md:border-blue-500 md:py-2 md:px-5 md:rounded-xl md:hover:bg-blue-500 text-white">Beranda</a></li>
+        </ul>
+        <button class="hamburger-menu text-2xl md:hidden">
+          <i class="fa-solid fa-bars"></i>
+          <i class="fa-solid fa-xmark hidden"></i>
+        </button>
+      </nav>
+    </header>
+    
+
+    <!-- hero -->
+    <section class="bg-[url('/logosmk.jpg')] top-0 bg-cover ">
+      <div class="container mx-auto text-center text-white h-screen flex items-center">
+        <div class="mx-auto w-3/4 md:w-2/4">
+          <h3 class="text-5xl font-bold text-center mb-5">SMKN 4 TASIKMALAYA</h3>
+          <h3 class="text-3xl font-bold text-center mb-5">"BISA HEBAT"</h3>
+          <p class="text-wht-500 mb-5">CAKAP BERIMTAK (cerdas,aktif,kompetitif,adaptif dan produktif berlandaskan iman dan takwa)</p>
+          <a href="#portofolio" class="bg-blue-500 text-white py-2 px-5 rounded-xl hover:bg-blue-800">See All </a>
+        </div>
+      </div>
+    </section>
+
+    <!--data smk-->
+<section id="Statistik" class="py-20 bg-white">
+  <h3 class="text-5xl font-bold text-center mb-5">Statistik Data</h3>
+  <p class="text-gray-500 mb-5 text-center">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Neque, iure.</p>
+  <div class="grid grid-cols-2 md:grid-cols-4 w-11/12 md:container mx-auto gap-6">
+    
+    <!-- portofolio 1-->
+    <div class="shadow-xl flex flex-col items-center justify-center text-center p-6 
+                transition duration-300 transform hover:scale-105 hover:bg-blue-900 hover:text-white rounded-2xl">
+      <a href="">
+        <h4 class="font-bold text-5xl">1560</h4>
+        <div class="py-3 px-5">
+          <h4 class="font-bold">Peserta Didik</h4>
+        </div>
+      </a>
+    </div>
+
+    <!-- portofolio 2-->
+    <div class="shadow-xl flex flex-col items-center justify-center text-center p-6 
+                transition duration-300 transform hover:scale-105 hover:bg-blue-900 hover:text-white rounded-2xl">
+      <a href="">
+        <h4 class="font-bold text-5xl">100</h4>
+        <div class="py-3 px-5">
+          <h4 class="font-bold">Guru</h4>
+        </div>
+      </a>
+    </div>
+
+    <!-- portofolio 3-->
+    <div class="shadow-xl flex flex-col items-center justify-center text-center p-6 
+                transition duration-300 transform hover:scale-105 hover:bg-blue-900 hover:text-white rounded-2xl">
+      <a href="">
+        <h4 class="font-bold text-5xl">45</h4>
+        <div class="py-3 px-5">
+          <h4 class="font-bold">Rombel</h4>
+        </div>
+      </a>
+    </div>
+
+    <!-- portofolio 4-->
+    <div class="shadow-xl flex flex-col items-center justify-center text-center p-6 
+                transition duration-300 transform hover:scale-105 hover:bg-blue-900 hover:text-white rounded-2xl">
+      <a href="">
+        <h4 class="font-bold text-5xl">100</h4>
+        <div class="py-3 px-5">
+          <h4 class="font-bold">Ekstrakurikuler</h4>
+        </div>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+        
+
+    <!-- services -->
+    <section id="services" class="bg-gray-200 py-20">
+      <div class="w-11/12 md:container mx-auto">
+        <h3 class="text-5xl font-bold text-center mb-5">Profil V4TAS</h3>
+        <p class="text-gray-500 text-center mb-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi, odit.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <!-- service 1-->
+          <div class="flex space-x-5 py-8 px-8 bg-white rounded-xl items-start">
+            <img width="100px" class="items-center" src="/smkn.jpg" />
+            <div>
+              <h4 class="text-2xl font-bold mb-5">PROFIL SMKN4 TSM</h4>
+              <p class="text-gray-500 mb-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. In numquam perspiciatis quis! Atque, explicabo voluptates?</p>
+              <a href="profil_smkn4.html" class="hover:text-gray-500">read more</a>
+            </div>
+          </div>
+
+          <!-- service 2-->
+          <div class="flex space-x-5 py-8 px-8 bg-white rounded-xl items-start">
+            <img width="100px" class="items-center" src="https://purbaqueen.github.io/pis/assets/img/logo/pplg.png" />
+            <div>
+              <h4 class="text-2xl font-bold mb-5">PPLG</h4>
+              <p class="text-gray-500 mb-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. In numquam perspiciatis quis! Atque, explicabo voluptates?</p>
+              <a href="" class="hover:text-gray-500">read more</a>
+            </div>
+          </div>
+
+          <!-- service 3-->
+          <div class="flex space-x-5 py-8 px-8 bg-white rounded-xl items-start">
+            <img width="100px" class="items-center" src="https://purbaqueen.github.io/pis/assets/img/logo/tkjt.png " />
+            <div>
+              <h4 class="text-2xl font-bold mb-5">TJKT</h4>
+              <p class="text-gray-500 mb-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. In numquam perspiciatis quis! Atque, explicabo voluptates?</p>
+              <a href="" class="hover:text-gray-500">read more</a>
+            </div>
+          </div>
+          <!-- service 34-->
+           <div class="flex space-x-5 py-8 px-8 bg-white rounded-xl items-start">
+            <img width="100px" class="items-center" src="https://purbaqueen.github.io/pis/assets/img/logo/tbsm.png" />
+            <div>
+              <h4 class="text-2xl font-bold mb-5">TBSM</h4>
+              <p class="text-gray-500 mb-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. In numquam perspiciatis quis! Atque, explicabo voluptates?</p>
+              <a href="" class="hover:text-gray-500">read more</a>
+            </div>
+          </div>
+           <!-- service 5-->
+          <div class="flex space-x-5 py-8 px-8 bg-white rounded-xl items-start">
+            <img width="100px" class="items-center" src="/dkv.jpg" />
+            <div>
+              <h4 class="text-2xl font-bold mb-5">DKV</h4>
+              <p class="text-gray-500 mb-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. In numquam perspiciatis quis! Atque, explicabo voluptates?</p>
+              <a href="" class="hover:text-gray-500">read more</a>
+            </div>
+          </div>
+          <!-- service 6-->
+          <div class="flex space-x-5 py-8 px-8 bg-white rounded-xl items-start">
+            <img width="100px" class="items-center" src="https://purbaqueen.github.io/pis/assets/img/logo/toi.png" />
+            <div>
+              <h4 class="text-2xl font-bold mb-5">TOI</h4>
+              <p class="text-gray-500 mb-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. In numquam perspiciatis quis! Atque, explicabo voluptates?</p>
+              <a href="" class="hover:text-gray-500">read more</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- portofolio -->
+    <section id="portofolio" class="py-20 bg-white">
+      <h3 class="text-5xl font-bold text-center mb-5">Esktrakulikuler</h3>
+      <p class="text-gray-500 mb-5 text-center">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Neque, iure.</p>
+      <div class="grid grid-cols-2 md:grid-cols-4 w-11/12 md:container mx-auto gap-6">
+        <!-- portofolio 1-->
+        <div class="shadow-xl">
+          <a href="">
+            <img src="/paskib.jpg" class="flex space-x-5 py-8 px-8" />
+            <div class="py-3 px-5">
+              <h4 class="text-center font-bold">Paskibra</h4>
+            </div>
+          </a>
+        </div>  
+        <!-- portofolio 2-->
+        <div class="shadow-xl">
+          <a href="">
+            <img src="/pramuka.jpg" class="flex space-x-5 py-8 px-8" />
+            <div class="py-3 px-5">
+              <h4 class="text-center font-bold">Pramuka</h4>
+            </div>
+          </a>
+        </div>
+        <!-- portofolio 3-->
+        <div class="shadow-xl">
+          <a href="">
+            <img src="/pks.jpg" class="flex space-x-5 py-8 px-8" />
+            <div class="py-3 px-5">
+              <h4 class="text-center font-bold">PKS</h4>
+            </div>
+          </a>
+        </div>
+        <!-- portofolio 4-->
+        <div class="shadow-xl">
+          <a href="">
+            <img src="/pmr.jpg" class="flex space-x-5 py-8 px-8" />
+            <div class="py-3 px-5">
+              <h4 class="text-center font-bold">PMR</h4>
+            </div>
+          </a>
+        </div>
+        <!-- portofolio 5-->
+         <div class="shadow-xl">
+          <a href="">
+            <img src="/futsal.jpg" class="flex space-x-5 py-8 px-8" />
+            <div class="py-3 px-5">
+              <h4 class="text-center font-bold">Futsal</h4>
+            </div>
+          </a>
+        </div>
+        <!-- portofolio 6-->
+         <div class="shadow-xl">
+          <a href="">
+            <img src="/voli.CWmBNJvq.jpg" class="flex space-x-5 py-8 px-8" />
+            <div class="py-3 px-5">
+              <h4 class="text-center font-bold">Voli</h4>
+            </div>
+          </a>
+        </div>
+         <!-- portofolio 7-->
+          <div class="shadow-xl">
+          <a href="">
+            <img src="/seni.jpg" class="flex space-x-5 py-8 px-8" />
+            <div class="py-3 px-5">
+              <h4 class="text-center font-bold">Seni</h4>
+            </div>
+          </a>
+        </div>
+        <!-- portofolio 8-->
+        <div class="shadow-xl">
+          <a href="">
+            <img src="/rohis.jpg" class="flex space-x-5 py-8 px-8" />
+            <div class="py-3 px-5">
+              <h4 class="text-center font-bold">Rohis</h4>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- services -->
+    <section id="services" class="bg-gray-200 py-20">
+      <div class="w-11/12 md:container mx-auto">
+        <h3 class="text-5xl font-bold text-center mb-5">Profil V4TAS</h3>
+        <p class="text-gray-500 text-center mb-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi, odit.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+         
+          
+
+          <!-- service 3-->
+          <div class="flex space-x-5 py-8 px-8 bg-white rounded-xl items-start">
+            <img width="350px" class="items-center" src="/kpl sekolah.png " />
+            <div>
+              <h4 class="text-2xl font-bold mb-5">TJKT</h4>
+              <p class="text-gray-500 mb-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. In numquam perspiciatis quis! Atque, explicabo voluptates?</p>
+              <a href="" class="hover:text-gray-500">read more</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    
+    <!-- about -->
+    <section id="about" class="w-11/12 md:container mx-auto py-20">
+      <div class="flex space-x-10 items-start">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.2131637995935!2d108.24960308482454!3d-7.329939953194901!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6f59eeb6bda36f%3A0xa9e724a275da6c2d!2sSMK%20Negeri%204%20Tasikmalaya!5e0!3m2!1sid!2sid!4v1755759470096!5m2!1sid!2sid" width="600" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe> 
+        <div>
+          
+          <h3 class="text-5xl font-bold mb-5">Hubungi Kami</h3>
+          <p class="mb-5 pb-5 border-b border-gray-900 flex items-center gap-2">
+  <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+    <path fill-rule="evenodd" d="M11.906 1.994a8.002 8.002 0 0 1 8.09 8.421 7.996 7.996 0 0 1-1.297 3.957.996.996 0 0 1-.133.204l-.108.129c-.178.243-.37.477-.573.699l-5.112 6.224a1 1 0 0 1-1.545 0L5.982 15.26l-.002-.002a18.146 18.146 0 0 1-.309-.38l-.133-.163a.999.999 0 0 1-.13-.202 7.995 7.995 0 0 1 6.498-12.518ZM15 9.997a3 3 0 1 1-5.999 0 3 3 0 0 1 5.999 0Z" clip-rule="evenodd"/>
+  </svg>
+  <span>
+    SMKN 4 Tasikmalaya. <br> Jl Depok Kel. Sukamenak Kec. Purbaratu Kota Tasikmalaya <br> 46196.
+  </span>
+</p>
+
+
+         <p class="mb-5 pb-5 border-b border-gray-900 flex items-center gap-2">
+  <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+    <path d="M6.97825 3.99999c-.3729 0-.74128.08169-1.07926.23934-.32394.15109-.61243.36845-.84696.63786-1.81892 1.82189-2.35302 3.87423-1.89899 5.93671.43916 1.9949 1.77747 3.8929 3.45642 5.572 1.67897 1.6791 3.57614 3.0176 5.57034 3.4591 2.0612.4563 4.1141-.0726 5.9396-1.8853.2705-.2348.4888-.524.6405-.8489.1581-.3387.2401-.7081.2401-1.0819 0-.3739-.082-.7432-.2401-1.0819-.1516-.3247-.3696-.6137-.6398-.8483l-1.2098-1.2106c-.5043-.5041-1.1879-.7872-1.9007-.7872-.7128 0-1.3968.2835-1.9011.7876l-.6178.6181c-.1512.1513-.3563.2363-.5701.2363-.2138 0-.4189-.085-.5701-.2363l-1.85336-1.8545c-.15117-.1513-.23609-.3565-.23609-.5704 0-.214.08493-.4192.23613-.5705l.61812-.61851c.5037-.50461.7867-1.18868.7867-1.90191s-.2833-1.39767-.7871-1.90228L8.90499 4.8778c-.23462-.26969-.5233-.48727-.84749-.63847-.33798-.15765-.70636-.23934-1.07925-.23934Z"/>
+    <path fill-rule="evenodd" d="M18.0299 8.98132c0 .55229-.4477 1-1 .99999l-3.03-.00002c-.5522 0-1-.44772-1-1V5.99995c0-.55229.4478-1 1-1 .5523 0 1 .44771 1 1v.58112l3.3184-3.29111c.3921-.38892 1.0253-.38631 1.4142.00582.3889.39213.3863 1.02529-.0058 1.4142l-3.2984 3.27133h.6016c.5523.00001 1 .44773 1 1.00001Z" clip-rule="evenodd"/>
+  </svg>
+  <span>+62 265 312059</span>
+</p>
+
+         <p class="mb-5 pb-5 border-b border-gray-900 flex items-center gap-2">
+  <svg class="w-[24px] h-[24px] text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+  <path d="M2.038 5.61A2.01 2.01 0 0 0 2 6v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6c0-.12-.01-.238-.03-.352l-.866.65-7.89 6.032a2 2 0 0 1-2.429 0L2.884 6.288l-.846-.677Z"/>
+  <path d="M20.677 4.117A1.996 1.996 0 0 0 20 4H4c-.225 0-.44.037-.642.105l.758.607L12 10.742 19.9 4.7l.777-.583Z"/>
+</svg>
+
+  <span> Info@smkn4-tsm.sch.id</span>
+</p>
+
+          <ul class="md:flex md:space-x-5">
+            <li>
+              <a href="https://www.tiktok.com/@smkn4tasikmalaya?_t=ZS-8z3YUwg8VGP&_r=1"><i class="fa-brands fa-tiktok"></i> Tiktok</a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/smkn4tsmofficial?igsh=MW94NmtlenB3NHcyNA=="><i class="fa-brands fa-instagram"></i> Instagram</a>
+            </li>
+            <li>
+              <a href="https://youtube.com/@smkn4tasikmalayamediaoffic704?si=CXvBo0l5iSKx5Oj6"><i class="fa-brands fa-youtube"></i> YouTube</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer class="py-5 text-center font-bold">&copy;huzaifarmdnsaputra.
+      <br> di masak dengan kekuatan dari naruto di tambah kekuatan sasuke  
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
